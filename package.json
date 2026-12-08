@@ -1,0 +1,9 @@
+{
+  "name": "milivis-relay",
+  "version": "1.0.0",
+  "description": "Relay do jogo online MILIVIS ARCANE: liga o anfitriao e os convidados pelo codigo da sala.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
